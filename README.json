@@ -10,16 +10,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "This repo has moved to https://github.com/HenryNdubuaku/cognition-compendium",
-            "homepage": "https://github.com/HenryNdubuaku/cognition-compendium",
+            "description": "This repo has moved to https://github.com/HenryNdubuaku/intelligent-systems-compendium",
+            "homepage": "https://github.com/HenryNdubuaku/intelligent-systems-compendium",
             "id": 1475161166,
             "language": "HTML",
             "license": null,
-            "last_commit": "2026-11-28T03:48:57Z",
+            "last_commit": "2026-11-30T05:10:38Z",
             "open_issues": 0,
             "owner": "HenryNdubuaku",
             "repo": "maths-cs-ai-compendium",
-            "stars": 2,
+            "stars": 8,
             "topics": []
           },
           "first_seen": "2026-11-28T22:14:27.056Z"
@@ -42,7 +42,7 @@
                 "open_issues": 0,
                 "owner": "stas00",
                 "repo": "ml-engineering",
-                "stars": 19752,
+                "stars": 19764,
                 "topics": [
                   "ai",
                   "debugging",
@@ -159,7 +159,7 @@
                     "open_issues": 1,
                     "owner": "MathFoundationRL",
                     "repo": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
-                    "stars": 18611,
+                    "stars": 18623,
                     "topics": [
                       "artificial-intelligence",
                       "book",
@@ -266,11 +266,11 @@
             "id": 172640711,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T04:36:19Z",
-            "open_issues": 515,
+            "last_commit": "2026-12-01T04:38:42Z",
+            "open_issues": 510,
             "owner": "lightvector",
             "repo": "KataGo",
-            "stars": 5320,
+            "stars": 5325,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:05.117Z"
@@ -379,7 +379,7 @@
             "open_issues": 25,
             "owner": "DoctorWkt",
             "repo": "acwj",
-            "stars": 13541,
+            "stars": 13545,
             "topics": [
               "c",
               "compiler",
@@ -410,10 +410,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-10-28T19:05:33Z",
-                "open_issues": 113,
+                "open_issues": 115,
                 "owner": "microsoft",
                 "repo": "DirectX-Graphics-Samples",
-                "stars": 6889,
+                "stars": 6891,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:05.117Z"
@@ -479,7 +479,7 @@
                 "open_issues": 3,
                 "owner": "fendevel",
                 "repo": "Guide-to-Modern-OpenGL-Functions",
-                "stars": 1479,
+                "stars": 1481,
                 "topics": [
                   "direct-state-access",
                   "dsa",
@@ -519,7 +519,7 @@
                 "open_issues": 18,
                 "owner": "lettier",
                 "repo": "3d-game-shaders-for-beginners",
-                "stars": 20167,
+                "stars": 20173,
                 "topics": [
                   "3d",
                   "3d-graphics",
@@ -679,7 +679,7 @@
             "open_issues": 21,
             "owner": "dendibakh",
             "repo": "perf-book",
-            "stars": 3708,
+            "stars": 3709,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:05.117Z"
@@ -743,7 +743,7 @@
                 "open_issues": 0,
                 "owner": "carloocchiena",
                 "repo": "the_statistics_handbook",
-                "stars": 272,
+                "stars": 273,
                 "topics": [
                   "data-science",
                   "latex",
@@ -780,7 +780,7 @@
             "open_issues": 3,
             "owner": "ahegazy0",
             "repo": "linux-basics-for-hackers-notes",
-            "stars": 1942,
+            "stars": 1943,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:05.117Z"
@@ -803,7 +803,7 @@
                 "open_issues": 24,
                 "owner": "rust-embedded",
                 "repo": "rust-raspberrypi-OS-tutorials",
-                "stars": 14763,
+                "stars": 14764,
                 "topics": [
                   "aarch64",
                   "arm64",
@@ -854,7 +854,7 @@
                 "open_issues": 24,
                 "owner": "FFmpeg",
                 "repo": "asm-lessons",
-                "stars": 12203,
+                "stars": 12202,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:07:05.117Z"
@@ -882,7 +882,7 @@
                 "open_issues": 11,
                 "owner": "bobbyiliev",
                 "repo": "introduction-to-bash-scripting",
-                "stars": 6405,
+                "stars": 6404,
                 "topics": [
                   "100daysofcode",
                   "bash",
@@ -975,7 +975,7 @@
                 "open_issues": 249,
                 "owner": "Asabeneh",
                 "repo": "30-Days-Of-Python",
-                "stars": 79818,
+                "stars": 79932,
                 "topics": [
                   "30-days-of-python",
                   "data",
@@ -1012,7 +1012,7 @@
                 "open_issues": 20,
                 "owner": "rougier",
                 "repo": "scientific-visualization-book",
-                "stars": 11739,
+                "stars": 11741,
                 "topics": [
                   "book",
                   "dataviz",
@@ -1119,7 +1119,7 @@
             "open_issues": 1,
             "owner": "michiganrobotics",
             "repo": "rob501",
-            "stars": 3073,
+            "stars": 3074,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:05.117Z"
@@ -1140,7 +1140,7 @@
             "open_issues": 2,
             "owner": "henki-robotics",
             "repo": "robotics_essentials_ros2",
-            "stars": 2729,
+            "stars": 2731,
             "topics": [
               "course",
               "navigation",
@@ -1176,7 +1176,7 @@
                 "open_issues": 18,
                 "owner": "iggredible",
                 "repo": "Learn-Vim",
-                "stars": 15371,
+                "stars": 15373,
                 "topics": [
                   "advanced",
                   "beginner",
@@ -1226,7 +1226,7 @@
             "open_issues": 2056,
             "owner": "alex",
             "repo": "what-happens-when",
-            "stars": 43506,
+            "stars": 43507,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:05.117Z"
@@ -1417,10 +1417,10 @@
             "language": "Markdown",
             "license": null,
             "last_commit": "2026-11-19T05:32:02Z",
-            "open_issues": 649,
+            "open_issues": 653,
             "owner": "codecrafters-io",
             "repo": "build-your-own-x",
-            "stars": 566400,
+            "stars": 566639,
             "topics": [
               "awesome-list",
               "free",
@@ -1444,11 +1444,11 @@
             "id": 88011908,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T06:41:02Z",
-            "open_issues": 216,
+            "last_commit": "2026-11-30T06:42:34Z",
+            "open_issues": 214,
             "owner": "practical-tutorials",
             "repo": "project-based-learning",
-            "stars": 290693,
+            "stars": 290781,
             "topics": [
               "beginner-project",
               "cpp",
@@ -1478,7 +1478,7 @@
             "open_issues": 8,
             "owner": "valeman",
             "repo": "Awesome_Math_Books",
-            "stars": 7525,
+            "stars": 7535,
             "topics": []
           },
           "first_seen": "2026-08-29T00:07:05.117Z"
@@ -1509,7 +1509,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:16:10.861Z",
+    "last_updated": "2026-12-01T06:07:46.382Z",
     "original_repository_info": {
       "archived": false,
       "description": "This is a list of links to different freely available learning resources about computer programming, math, and science.",
